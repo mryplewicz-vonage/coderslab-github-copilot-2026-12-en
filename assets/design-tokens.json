@@ -1,0 +1,273 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "meta": {
+    "name": "Coders Lab Inspired Design System",
+    "sourceUrl": "https://coderslab.com/en",
+    "extractedAt": "2026-12-09",
+    "referenceScreenshot": "assets/homepage.png"
+  },
+  "color": {
+    "brand": {
+      "primary": {
+        "value": "#faba20",
+        "description": "Primary brand gold/yellow used for primary CTAs, highlights, and accent borders"
+      },
+      "primaryHover": {
+        "value": "#f7b52f",
+        "description": "Warm gold hover/active accent"
+      },
+      "primaryWordmark": {
+        "value": "#ffa81d",
+        "description": "Logo accent amber used in the brand wordmark"
+      },
+      "dark": {
+        "value": "#2a3030",
+        "description": "Primary brand charcoal used for header, dark CTAs, and primary body text"
+      },
+      "darkHeader": {
+        "value": "rgba(42, 48, 48, 0.98)",
+        "description": "Semi-opaque sticky navigation bar background"
+      },
+      "accentInfo": {
+        "value": "#69ccea",
+        "description": "Secondary sky-cyan highlight accent"
+      }
+    },
+    "surface": {
+      "page": {
+        "value": "#ffffff",
+        "description": "Default page and card background"
+      },
+      "subtle": {
+        "value": "#f3f3f3",
+        "description": "Subtle neutral section background"
+      },
+      "dark": {
+        "value": "#2a3030",
+        "description": "Dark surface for header, inverted cards, and dark CTAs"
+      },
+      "black": {
+        "value": "#000000",
+        "description": "High-contrast dark media/banner surface"
+      }
+    },
+    "text": {
+      "primary": {
+        "value": "#2a3030",
+        "description": "Default body and heading text on light surfaces"
+      },
+      "secondary": {
+        "value": "#4d4d4f",
+        "description": "Secondary copy, form input text, and supporting descriptions"
+      },
+      "muted": {
+        "value": "#606060",
+        "description": "Muted captions, metadata, and subtle labels"
+      },
+      "inverse": {
+        "value": "#ffffff",
+        "description": "Text on dark charcoal or photographic hero surfaces"
+      },
+      "strong": {
+        "value": "#000000",
+        "description": "High-emphasis numeric statistics and display highlights"
+      }
+    },
+    "border": {
+      "subtle": {
+        "value": "#eeeeee",
+        "description": "Default card and container border"
+      },
+      "default": {
+        "value": "#ebebeb",
+        "description": "Section dividers and secondary borders"
+      },
+      "input": {
+        "value": "#d7d7d7",
+        "description": "Form input default border"
+      },
+      "accent": {
+        "value": "#faba20",
+        "description": "Highlighted card, carousel control, or active state border"
+      },
+      "dark": {
+        "value": "#2a3030",
+        "description": "High-contrast dark border"
+      },
+      "inverse": {
+        "value": "#ffffff",
+        "description": "Outline button border on dark backgrounds"
+      }
+    },
+    "semantic": {
+      "error": {
+        "value": "#d32f2f",
+        "description": "Validation error and destructive feedback"
+      },
+      "success": {
+        "value": "#2e7d32",
+        "description": "Success confirmation feedback"
+      },
+      "warning": {
+        "value": "#faba20",
+        "description": "Warning highlight aligned with brand gold"
+      },
+      "info": {
+        "value": "#69ccea",
+        "description": "Informational highlight"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "heading": "Ubuntu, sans-serif",
+      "ui": "Ubuntu, sans-serif",
+      "body": "\"Open Sans\", sans-serif"
+    },
+    "scale": {
+      "heroTitle": {
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": 500,
+        "lineHeight": "1.15"
+      },
+      "h1": {
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": 500,
+        "lineHeight": "1.1"
+      },
+      "h2": {
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": 500,
+        "lineHeight": "1.1"
+      },
+      "h3": {
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": 600,
+        "lineHeight": "1.1"
+      },
+      "h4": {
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": 700,
+        "lineHeight": "1.1"
+      },
+      "body": {
+        "fontFamily": "\"Open Sans\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": "1.5"
+      },
+      "nav": {
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": "1.4"
+      },
+      "buttonPrimary": {
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": 600,
+        "lineHeight": "1.2"
+      },
+      "buttonSmall": {
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": "1.2"
+      },
+      "input": {
+        "fontFamily": "\"Open Sans\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": "1.4"
+      }
+    }
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "40px",
+    "sectionPaddingY": "40px",
+    "sectionPaddingX": "40px",
+    "headerHeight": "51px"
+  },
+  "borderRadius": {
+    "sm": "5px",
+    "card": "10px",
+    "cardTop": "10px 10px 0 0",
+    "md": "15px",
+    "input": "25px",
+    "pill": "40px",
+    "pillLg": "50px",
+    "full": "50%"
+  },
+  "shadow": {
+    "none": "none",
+    "elevated": "0 0 90px 0 rgba(0, 0, 0, 0.16)"
+  },
+  "components": {
+    "header": {
+      "background": "rgba(42, 48, 48, 0.98)",
+      "color": "#ffffff",
+      "height": "51px",
+      "logoSize": "120px x 30px"
+    },
+    "button": {
+      "primary": {
+        "background": "#faba20",
+        "color": "#2a3030",
+        "border": "1.6px solid #faba20",
+        "borderRadius": "40px",
+        "padding": "12px 30px",
+        "minHeight": "50px",
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": 600
+      },
+      "secondaryDark": {
+        "background": "#2a3030",
+        "color": "#ffffff",
+        "border": "1.6px solid #2a3030",
+        "borderRadius": "40px",
+        "padding": "12px 40px",
+        "minHeight": "50px",
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": 600
+      },
+      "outlineLight": {
+        "background": "transparent",
+        "color": "#ffffff",
+        "border": "1px solid #ffffff",
+        "borderRadius": "40px",
+        "padding": "0 20px",
+        "minHeight": "31px",
+        "fontFamily": "Ubuntu, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": 400
+      }
+    },
+    "input": {
+      "background": "#ffffff",
+      "color": "#4d4d4f",
+      "border": "1px solid #d7d7d7",
+      "borderRadius": "25px",
+      "padding": "12px 12px 12px 24px",
+      "fontSize": "14px",
+      "minHeight": "37px"
+    },
+    "card": {
+      "background": "#ffffff",
+      "border": "1px solid #eeeeee",
+      "borderRadius": "10px",
+      "boxShadow": "none"
+    }
+  }
+}
